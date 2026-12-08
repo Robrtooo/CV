@@ -3,7 +3,7 @@
 #   Archives (non maintenues) : old/ -> voir old/README.md
 CV   = cv-nathan-palvadeau
 OUT  = build
-PDF  = CV - Nathan Palvadeau - Security Monitoring Analyst.pdf
+PDF  = CV - Nathan Palvadeau - Analyste Sécurité de l'Information.pdf
 # Copie de travail pour les dépôts de candidature. Ignorée si absente
 # (clone sur une autre machine, import Overleaf) pour ne pas casser le build.
 SYNC = /home/robertoo/Documents/Sorbonne
